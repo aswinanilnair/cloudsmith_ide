@@ -15,7 +15,7 @@ Final project for CSCI 5253: Datacenter Scale Computing, University of Colorado 
 
 ## Live application
 
-**Link to Application:** [TBD](https://cloudsmith-api-yqgdkzutoa-uc.a.run.app)
+**Link to Application:** [Link](https://cloudsmith-api-yqgdkzutoa-uc.a.run.app)
 
 Workspaces open on the worker VMs at `http://ws-<id>.<worker-ip>.sslip.io/`. The dashboard links
 to them, so there is nothing else to configure.
