@@ -15,10 +15,15 @@ Final project for CSCI 5253: Datacenter Scale Computing, University of Colorado 
 
 ## Live application
 
-**Link to Application:** TBD
+**Link to Application:** [TBD](https://cloudsmith-api-yqgdkzutoa-uc.a.run.app)
 
 Workspaces open on the worker VMs at `http://ws-<id>.<worker-ip>.sslip.io/`. The dashboard links
 to them, so there is nothing else to configure.
+
+> [!NOTE]
+> Some home networks block plain-HTTP `*.sslip.io` addresses,
+> so a workspace fails with "WebSocket close with status code 1006". If that happens, open it from
+> another network, such as a phone hotspot.
 
 ## Architecture
 
